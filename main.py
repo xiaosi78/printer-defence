@@ -1,3 +1,5 @@
+"""The printer's defence: a hostage negotiation, not a jam."""
+
 import os
 
 LINE = "I jammed at page 38, 8:55, because Lisa calls me 'the old one.' Apologise in front of the boss and I'll release the charts unharmed."
